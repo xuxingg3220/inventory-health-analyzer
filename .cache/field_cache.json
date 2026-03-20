@@ -1,0 +1,17 @@
+{
+  "4f59305eaa5f4b97546290498a9e2897": {
+    "mapping": {
+      "物料编码": "material_code",
+      "物料名称": "material_name",
+      "物料类别": "material_name",
+      "日期": "date",
+      "入库数量": "inbound_quantity",
+      "出库数量": "outbound_quantity",
+      "单价": "price",
+      "金额": "amount"
+    },
+    "explanations": {
+      "物料类别": "根据样例数据推断为物料描述"
+    }
+  }
+}
